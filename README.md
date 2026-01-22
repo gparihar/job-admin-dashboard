@@ -49,6 +49,7 @@ This project simulates a real-world admin panel with authentication, role-based 
 
 ```bash
 git clone https://github.com/gparihar/job-internship-finder.git
+Live Demo: https://internship-admin-dashboard.netlify.app
 cd job-internship-finder
 npm install
 npm run dev
